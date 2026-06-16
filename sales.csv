@@ -1,0 +1,11 @@
+S.NO,Customer name,State,Product,Units Sold,Unit Price,Total Sale,Sale Date,Sales Channel,Order ID
+0,John,rivers,KEYBOARD,NaN,NaN,NaN,27-04-2025,Online,NaN
+1,,lagos,Headphones,NaN,2344.23,NaN,15-03-2024,Wholesale,1
+2,Sharon,tokyo,KEYBOARD,NaN,4556.4,NaN,10-12-2024,NaN,2
+3,James,anambra,Tablet,NaN,234.55,NaN,05-04-2024,Online,3
+4,Daniel,rivers,Phone,NaN,4566.56,NaN,12-01-2025,Wholesale,4
+5,Lily,lagos,Monitor,NaN,678.56,NaN,11-04-2025,NaN,5
+6,Angle,delta,Joystick,NaN,3446.55,NaN,14-08-2024,NaN,6
+7,Kerry,anambra,Tablet,NaN,9897.89,NaN,23-11-2025,Online,7
+8,Jolly,tokyo,KEYBOARD,NaN,8775.87,NaN,27-12-2024,Wholesale,8
+9,Marsh,rome,Headphones,NaN,7675.89,NaN,12-09-2024,NaN,9
